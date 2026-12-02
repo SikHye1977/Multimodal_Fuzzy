@@ -1,0 +1,27 @@
+{
+  "scope": "Representation-level adaptations evaluated with the existing 512-bit BCH syndrome sketch, t=32; not full source-system replications.",
+  "mdh_fca_and_mdh_bla": {
+    "title": "Learning to Authenticate with Deep Multibiometric Hashing and Neural Network Decoding",
+    "url": "https://arxiv.org/abs/1902.04149",
+    "retained": "FCA concatenation / BLA outer product, learned fusion and hashing layers, tanh continuation, classification + E2 + E3 objectives (equations 2-6).",
+    "changed": "Frozen ArcFace/DeepPrint embeddings replace trainable VGG19 face/iris networks; MUCT/UareU virtual pairing; enrollment means of 5 and query 1; 512 output bits; 512-wide fusion hidden layer; fixed beta schedule; original BCH secure sketch replaces the entire NND/codeword-target procedure.",
+    "loss_note": "E3 is implemented per sample as printed in Eq.5. It does not prove independent or high-entropy bits. Hyperparameters are local settings, not claimed author defaults."
+  },
+  "gmu_mdh": {
+    "title": "Gated Multimodal Units for Information Fusion",
+    "url": "https://arxiv.org/abs/1702.01992",
+    "retained": "Two tanh projections, sigmoid gate on concatenated original modality inputs, coordinate-wise weighted sum.",
+    "changed": "GMU was not a biometric cryptosystem or binary hashing model. A 512-bit hash head, MDH objective and existing BCH are added for this controlled adaptation."
+  },
+  "itq": {
+    "title": "Iterative Quantization: A Procrustean Approach to Learning Binary Codes",
+    "url": "https://slazebni.cs.illinois.edu/publications/cvpr11_small_code.pdf",
+    "retained": "TRAIN mean centering and PCA, random orthogonal initialization, alternating sign and orthogonal Procrustes updates, 50 iterations.",
+    "changed": "Applied to concatenated face/fingerprint embeddings and 512 output bits; no CCA or biometric-specific supervision. BCH is an external evaluation backend."
+  },
+  "not_separate_baselines": {
+    "Deep Hashing for Secure Multimodal Biometrics": "Its related FCA/BLA hashing architecture overlaps the MDH family. User-held bit-selection keys and RS-based protected authentication are not silently represented as the same public-syndrome BCH protocol.",
+    "Deep multi-biometric fuzzy commitment scheme (2025)": "Hadamard/Reed-Solomon block coding and bit rearrangement are not faithfully reproduced by replacing them with one t=32 BCH block; common bit permutations preserve Hamming distance."
+  },
+  "local_utilities": "Protocol, BCH bridge and evaluation adapted from scripts/s46_fusion_bch512; imports restricted to scripts/common data/runtime/paths. Original BCH sources are compiled without editing."
+}

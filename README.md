@@ -148,3 +148,10 @@ bash feature_extractors/run.sh -m unittest scripts.s19_neural_threshold.test_exp
 기존 D/last(epoch 100)는 공개 τ 공격에서 얼굴·지문 BCH 등록 비트 복원이 모두 100%였으므로,
 높은 정상 복구율이 공개정보 보호까지 만족한 결과는 아닙니다. 보안 제약으로 선택한
 best는 세 seed 모두 epoch 0이었으며, 코드에서도 best/last를 별도로 평가합니다.
+
+## 멀티모달 융합·해싱과 BCH(t=32) 비교
+
+[통합 실험 안내와 결과표](reproduce_basline/COMPARISON.md)에 얼굴–지문 및 장문–장정맥의
+MDH-FCA / MDH-BLA / GMU+MDH / PCA-ITQ, 내부 Concat 대조군과 Concat+DCCA를 정리했습니다.
+실행 순서, 공통 조건, 모델 구조와 검사 명령도 포함합니다. 데이터셋·가중치·임베딩·
+개인별 비트열·실행 결과는 커밋에서 제외합니다.

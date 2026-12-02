@@ -1,0 +1,33 @@
+{
+  "repository": "https://github.com/xuliangcs/compnet",
+  "revision": "664747eef9442aaa58a826b26f1679398f330e49",
+  "files": [
+    {
+      "local": "vendor/compnet.py",
+      "upstream": "CompNet/models/compnet.py",
+      "sha256": "e7ca20596f73a14712a44eabfdb26e9392695f9c5d3390efd213900dccab0a63"
+    },
+    {
+      "local": "vendor/dataset.py",
+      "upstream": "CompNet/models/dataset.py",
+      "sha256": "8b5ed0a6f575da99db7b2b622c4f711732628a56cd9a09130d31f43db34b29a3"
+    },
+    {
+      "local": "vendor/LICENSE",
+      "upstream": "LICENSE",
+      "sha256": "517acfe79046fca3d989a5a6f8b55b8c3919bb442609bd9ed0e81af6e25deb3a"
+    },
+    {
+      "local": "vendor/README.upstream.md",
+      "upstream": "README.md",
+      "sha256": "c861786ab1aaafe9e297354d6c1fca9bf931ef9c3b11c31e7cc0483ea1e160c9"
+    }
+  ],
+  "vendor_model_unmodified": true,
+  "checkpoint": {
+    "filename": "net_params_tongji_600.pth",
+    "source": "https://drive.google.com/uc?id=1U4aPSGPMQRXwZanJQbqYDEM5u0OleFhf",
+    "training_dataset": "Tongji",
+    "sha256": "e27c86179dad2a69e9d9c7d4365eae5a31c3ccb4770a891a4ea3c1844d9f8a9a"
+  }
+}

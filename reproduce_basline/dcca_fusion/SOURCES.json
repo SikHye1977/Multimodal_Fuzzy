@@ -1,0 +1,34 @@
+{
+  "experiment": "DCCA auxiliary-loss ablation before Concat/Gated biometric hashing",
+  "not_a_complete_paper_reproduction": true,
+  "sources": [
+    {
+      "title": "Deep Canonical Correlation Analysis",
+      "url": "https://proceedings.mlr.press/v28/andrew13.html",
+      "retained": "Two learned projections, regularized within-view covariance whitening, canonical singular-value objective.",
+      "changed": "Frozen face/fingerprint embeddings; Cholesky whitening; float64; mean canonical correlation; joint MDH loss; virtual pairs."
+    },
+    {
+      "title": "Learning to Authenticate with Deep Multibiometric Hashing and Neural Network Decoding",
+      "url": "https://arxiv.org/abs/1902.04149",
+      "retained": "Classification, quantization, per-sample balance, and tanh continuation losses.",
+      "changed": "Small signed projections; Concat or learned gates; no NND; existing 512-bit BCH syndrome sketch t=32."
+    },
+    {
+      "title": "Gated Multimodal Units for Information Fusion",
+      "url": "https://arxiv.org/abs/1702.01992",
+      "retained": "Input-dependent coordinate-wise sigmoid gate and weighted sum.",
+      "changed": "Two-layer gate from signed projected embeddings; projection architecture differs from original GMU."
+    },
+    {
+      "title": "Large-Scale Supervised Multimodal Hashing with Semantic Correlation Maximization",
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/view/8995",
+      "role": "Novelty context: correlation-oriented multimodal hashing predates this experiment; not implemented here."
+    },
+    {
+      "title": "On Deep Multi-View Representation Learning",
+      "url": "https://proceedings.mlr.press/v37/wangb15.html",
+      "role": "DCCAE reference only. Reconstruction loss is deliberately absent from this first DCCA ablation."
+    }
+  ]
+}

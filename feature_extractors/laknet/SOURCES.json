@@ -1,0 +1,40 @@
+{
+  "repository": "https://github.com/Advance-VeinTech-Innovators/AGVBench",
+  "revision": "2e9289081379001b19faf03aad20700db08c9192",
+  "files": [
+    {
+      "local": "vendor/backbones/starlknet.py",
+      "upstream": "agvbench/models/backbones/starlknet.py",
+      "sha256": "063b4e5a9600b94fd2ea4b0453a1734b8bc7fd7041e2c85a1e4f0f975b7fc973"
+    },
+    {
+      "local": "vendor/backbones/base_backbone.py",
+      "upstream": "agvbench/models/backbones/base_backbone.py",
+      "sha256": "41aa8c5eb27bbabdc710bddb94bffa026caa259b4bd4f5400800196e20ecd106"
+    },
+    {
+      "local": "vendor/README.upstream.md",
+      "upstream": "README.md",
+      "sha256": "67664ca8a8c9895aa02c5cf089d5810e6fef8945f507fe323db87af9b576ebe3"
+    },
+    {
+      "local": "vendor/setup.upstream.py",
+      "upstream": "setup.py",
+      "sha256": "f791f54c8f9cf6122db8f46aae0b85b0242989ae91a0457e79197964110d278b"
+    },
+    {
+      "local": "vendor/configs/starlknet_s_vanilla_sz224_bs32.py",
+      "upstream": "configs/classification/scut1100/starlknet/600ep/starlknet_s_vanilla_sz224_bs32.py",
+      "sha256": "64f9392ba6f54f43e1b437e057bc30286dbd81a0cd99d829da7bc30ee4367ef4"
+    },
+    {
+      "local": "vendor/configs/scut1100_input.py",
+      "upstream": "configs/classification/_base_/scut1100/sz224_bs32_vanilla.py",
+      "sha256": "de91d5bb8ee95ec3ce06ca8b954839a2f95805a86f66df370dd364efff0c3baf"
+    }
+  ],
+  "vendor_model_unmodified": true,
+  "checkpoint": null,
+  "license_note": "Upstream README/setup.py declare Apache Software License; no LICENSE file present in pinned repository tree.",
+  "integration": "Local builder exposes only a real mmcv Registry; original backbone and BaseBackbone files remain byte-identical."
+}

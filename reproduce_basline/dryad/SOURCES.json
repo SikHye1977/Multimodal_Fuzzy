@@ -1,0 +1,44 @@
+{
+  "scope": "Three paper families adapted to a common frozen-feature, 512-bit syndrome-BCH(t=32) experiment. Not full source-system replications.",
+  "papers": [
+    {
+      "title": "Learning to Authenticate with Deep Multibiometric Hashing and Neural Network Decoding",
+      "authors": "Talreja, Soleymani, Valenti, Nasrabadi",
+      "year": 2019,
+      "url": "https://arxiv.org/abs/1902.04149",
+      "methods": ["mdh_fca", "mdh_bla"],
+      "retained": "FCA/BLA fusion, FC hashing, tanh continuation, classification plus E2 quantization and E3 per-sample balance (Eq.2-6).",
+      "changed": "Frozen ArcFace/DeepPrint replace trainable face/iris VGG19. New virtual MUCT/Dryad pairing, 3+1 enrollment, 512 bits, hidden FC512. Beta schedule and hyperparameters are local settings. Original pseudo-codeword target generation and NND are omitted; the user's BCH syndrome sketch is the common backend.",
+      "naming": "MDH-FCA/BLA + BCH, NOT full MDHND. Full MDHND remains a separate future experiment."
+    },
+    {
+      "title": "Gated Multimodal Units for Information Fusion",
+      "authors": "Arevalo, Solorio, Montes-y-Gomez, Gonzalez",
+      "year": 2017,
+      "url": "https://arxiv.org/abs/1702.01992",
+      "methods": ["gmu_mdh"],
+      "retained": "tanh modality projections, sigmoid coordinate gate on concatenated inputs, gated sum (Section 3.1).",
+      "changed": "Original movie classification task replaced by frozen biometric features; GMU width64, a 512-bit MDH head/objective and BCH are added. This is a fusion-operation baseline, not a published biometric cryptosystem."
+    },
+    {
+      "title": "Iterative Quantization: A Procrustean Approach to Learning Binary Codes",
+      "authors": "Gong and Lazebnik",
+      "year": 2011,
+      "url": "https://slazebni.cs.illinois.edu/publications/cvpr11_small_code.pdf",
+      "methods": ["itq"],
+      "retained": "TRAIN centering/PCA and alternating binary assignment/orthogonal Procrustes rotation (50 iterations).",
+      "changed": "Applied to concatenated 1024D face/fingerprint features with 512 output bits. No CCA or original retrieval protocol; exact BCH is an external backend."
+    }
+  ],
+  "controls": {
+    "face_mdh_and_finger_mdh": "Single-modal 512->1024->512->512 models; identical training people, epochs, optimizer, MDH loss, beta schedule and selection rule. Parameter counts differ and are reported.",
+    "pca_sign": "ITQ without learned rotation",
+    "raw_face_and_raw_finger": "Frozen 512D embedding sign, no learned hashing",
+    "random_projection": "Fixed Gaussian 1024->512 joint projection, public seed614"
+  },
+  "dataset": {
+    "url": "https://doi.org/10.5061/dryad.612jm649q",
+    "selected": "Source: 150 Dryad participants, right index finger (ID2), 600 images. Pixel-duplicate audit excludes participant6 (capture1=3, capture2=4); final149 people/596 images with149 one-to-one virtually paired MUCT people.89/30/30 real-person split.",
+    "unused": "Participant6, other Dryad fingers, DS1/DS2/DS3, and127 unassigned MUCT people are excluded. Source data are preserved."
+  }
+}

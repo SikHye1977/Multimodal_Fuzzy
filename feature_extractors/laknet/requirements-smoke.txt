@@ -1,0 +1,5 @@
+# Installed only in feature_extractors/results/palm_runtime, not the base environment.
+mmcv==1.7.2
+addict==2.4.0
+yapf==0.43.0
+tomli==2.2.1
